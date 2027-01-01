@@ -194,7 +194,7 @@ Exec=$WRAPPER %U
 Icon=signal-desktop
 Terminal=false
 Categories=Network;InstantMessaging;Chat;
-StartupWMClass=Signal
+StartupWMClass=signal
 MimeType=x-scheme-handler/sgnl;x-scheme-handler/signalcaptcha;
 Keywords=signal;messenger;chat;
 EOF
